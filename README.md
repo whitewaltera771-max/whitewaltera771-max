@@ -18,6 +18,8 @@ I’m interested in how terminal tools behave across different environments and 
 
 [**tmux**](https://github.com/whitewaltera771-max/tmux) · My fork of the [upstream terminal multiplexer](https://github.com/tmux/tmux). I’m curious about how sessions, windows, and panes fit together.
 
+[**Termux**](https://github.com/whitewaltera771-max/termux-app) · My fork of [Termux](https://github.com/termux/termux-app), a terminal emulator and Linux environment for Android.
+
 ### Contact
 
 For research questions or collaboration, reach me at [whitewaltera771@gmail.com](mailto:whitewaltera771@gmail.com).
